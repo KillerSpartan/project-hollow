@@ -1,4 +1,4 @@
-# Project Hollow (500 Startups Explorer)
+# Project Hollow (Natura 500 Platform)
 
 Este proyecto es una plataforma interactiva construida con **Next.js** y **Framer Motion**, diseñada para explorar y gestionar conexiones de startups. 
 
